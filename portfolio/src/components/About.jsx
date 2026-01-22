@@ -51,7 +51,7 @@ const About = () => {
                     in continuous learning and pushing the boundaries of what's possible on web.
                 </p>
                 {/* CARDS */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className=" grid grid-cols-1 md:grid-cols-2 gap-6 ">
                     {
                         aboutInfo.map((data,index)=>(
                             <div className="bg-black/30  rounded-2xl p-6 transition-transform
@@ -59,8 +59,8 @@ const About = () => {
                                 <div className="text-purple-600 text-4xl mb-4">
                                     <data.icon/>
                                 </div>
-                                <h3 className="text-xl font-semibold">{data.title}</h3>
-                                <p className="text-gray-400">{data.description}</p>
+                                <h3 className=" text-xl font-semibold">{data.title}</h3>
+                                <p className="hidden lg:block text-gray-400">{data.description}</p>
                             </div>
                         ))
                     }
