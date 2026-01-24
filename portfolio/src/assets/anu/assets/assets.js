@@ -68,7 +68,7 @@ export const skills = [
 export const projects = [
   {
     title: "E-Commerce Platform",
-    description: "A full-featured online store with shopping cart, user authentication, and payment processing.",
+    description: "A full-stack MERN e-commerce application with user authentication, product listing, cart management, and order processing using RESTful APIs.",
     image: projectImg1,
     tech: ["React", "Node.js", "MongoDB", "Stripe"],
     icons: [FaReact, FaNodeJs, FaDatabase , FaStripe],
@@ -78,7 +78,7 @@ export const projects = [
  
   {
     title: "Portfolio Website",
-    description: "A personal portfolio to showcase projects, skills, and blogs with dark/light mode support.",
+    description: "A responsive React.js portfolio website showcasing projects, skills, and smooth Ul animations.",
     image: projectImg4,
     tech: ["React.js", "Tailwind CSS", "Framer Motion"],
     icons: [FaReact, FaCloud],
@@ -87,7 +87,7 @@ export const projects = [
   },
   {
     title: "Chat App",
-    description: "A real-time chat application with group messaging, emojis, and file sharing.",
+    description: "A real-time chat application built with React, Node.js, and MongoDB, supporting  message, emojis, and file sharing..",
     image: projectImg5,
     tech: [ "React", "Node.js", "MongoDB"],
     icons: [FaReact, FaNodeJs, FaDatabase ],
@@ -96,7 +96,7 @@ export const projects = [
   },
   {
     title: "AI Image Generator",
-    description: "Generate images using AI prompts powered by OpenAI's DALL·E model and Cloudinary.",
+    description: "An Al-powered image generation web app that converts text prompts into images using API integration and authentication.",
     image: projectImg6,
     tech: ["React", "Cloudinary", "Tailwind CSS","Node.js","Express.js", "MongoDB"],
     icons: [FaRobot, FaReact, FaCloud],
