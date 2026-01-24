@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { skills } from '../assets/emma-watson-staitc/assets/assets'
+import { skills } from '../assets/anu/assets/assets'
 
 const Skills = () => {
   return (
@@ -30,8 +30,8 @@ const Skills = () => {
                             <p className="text-gray-400 mb-4">{skill.description}</p>
                             <div className="flex flex-wrap gap-2">
                                 {
-                                    skill.tags.map((tech)=>(
-                                        <span className="px-3 py-1 bg-stone-800 rounded-full text-sm" key={tech}>{tech}</span>
+                                    skill.tags.map((tech,i)=>(
+                                        <span className="px-3 py-1 bg-stone-800 rounded-full text-sm" key={tech + i}>{tech}</span>
                                     ))
                                 }
                             </div>

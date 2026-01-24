@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from 'framer-motion'
-import { projects } from '../assets/emma-watson-staitc/assets/assets'
+import { projects } from '../assets/anu/assets/assets'
 import ProjectCard from './ProjectCard'
 import { FaArrowRight } from 'react-icons/fa'
 

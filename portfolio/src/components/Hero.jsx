@@ -1,6 +1,6 @@
 import React from 'react'
 import { motion } from "motion/react"
-import { assets } from '../assets/emma-watson-staitc/assets/assets'
+import { assets } from '../assets/anu/assets/assets'
 const Hero = () => {
   return (
     <motion.div 
